@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-17",
+  "title": "Daily Olympiad Set — 17 December 2026 (Regenerated)",
+  "problems": [
+    {
+      "id": "al-01",
+      "subject": "Algebra",
+      "title": "A constrained quadratic",
+      "difficulty": 1,
+      "complexity": "D",
+      "statement": "Real numbers x and y satisfy x+y=8. Find the minimum possible value of x^2+y^2.",
+      "skills": [
+        "Cauchy–Schwarz",
+        "Equality case"
+      ],
+      "solution": "Since x^2+y^2 >= (x+y)^2/2 = 32/2 = 32, with equality exactly when x=y=4. The minimum is 32."
+    },
+    {
+      "id": "al-02",
+      "subject": "Algebra",
+      "title": "A reciprocal equation",
+      "difficulty": 2,
+      "complexity": "D",
+      "statement": "Find all real x such that x + 1/x = 5/2.",
+      "skills": [
+        "Algebraic manipulation",
+        "Quadratic equations"
+      ],
+      "solution": "Multiplying by x (which is nonzero) gives 2x^2-5x+2=0=(2x-1)(x-2). Thus x=1/2 or x=2; both satisfy the original equation."
+    },
+    {
+      "id": "al-03",
+      "subject": "Algebra",
+      "title": "A symmetric expression",
+      "difficulty": 2,
+      "complexity": "C",
+      "statement": "Given real numbers a,b with a+b=3 and ab=1, find a^3+b^3.",
+      "skills": [
+        "Symmetric identities",
+        "Substitution"
+      ],
+      "solution": "Use a^3+b^3=(a+b)^3-3ab(a+b). The value is 27-9=18."
+    },
+    {
+      "id": "al-04",
+      "subject": "Algebra",
+      "title": "A parameterized quadratic",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "For which real values of k does x^2-2kx+k+2=0 have two distinct real roots?",
+      "skills": [
+        "Discriminant",
+        "Parameter analysis"
+      ],
+      "solution": "The discriminant is Δ=4k^2-4(k+2)=4(k^2-k-2)=4(k-2)(k+1). Two distinct real roots require Δ>0, so k<-1 or k>2."
+    },
+    {
+      "id": "al-05",
+      "subject": "Algebra",
+      "title": "A three-variable inequality",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "Prove that for all real x,y,z, (x+y+z)^2 <= 3(x^2+y^2+z^2), and state the equality condition.",
+      "skills": [
+        "Cauchy–Schwarz",
+        "Equality conditions"
+      ],
+      "solution": "By Cauchy–Schwarz, (x+y+z)^2 <= (1^2+1^2+1^2)(x^2+y^2+z^2). Equality holds exactly when x=y=z."
+    },
+    {
+      "id": "al-06",
+      "subject": "Algebra",
+      "title": "A polynomial remainder",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "A monic cubic polynomial P satisfies P(1)=2, P(2)=3, and P(3)=6. Find the remainder when P(x) is divided by (x-1)(x-2)(x-3).",
+      "skills": [
+        "Polynomial interpolation",
+        "Remainder theorem"
+      ],
+      "solution": "The remainder has degree at most 2; write R(x)=ax^2+bx+c. Interpolation gives R(1)=2, R(2)=3, R(3)=6. The first differences are 1,3, so the second difference is 2 and a=1. Solving gives b=-2,c=3. Hence R(x)=x^2-2x+3."
+    },
+    {
+      "id": "al-07",
+      "subject": "Algebra",
+      "title": "An equality condition",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "Let a,b,c be positive real numbers with abc=1. Prove that (1+a)(1+b)(1+c) >= 8.",
+      "skills": [
+        "AM–GM",
+        "Equality case"
+      ],
+      "solution": "By AM–GM, 1+a >= 2√a, and similarly for b,c. Multiplying gives the product at least 8√(abc)=8. Equality occurs at a=b=c=1."
+    },
+    {
+      "id": "al-08",
+      "subject": "Algebra",
+      "title": "A reciprocal inequality",
+      "difficulty": 5,
+      "complexity": "B",
+      "statement": "Let x,y,z be positive real numbers with xyz=1. Prove that x/(1+x) + y/(1+y) + z/(1+z) >= 1.",
+      "skills": [
+        "Substitution",
+        "AM–GM",
+        "Rational inequalities"
+      ],
+      "solution": "Put the three fractions over the common positive denominator D=(1+x)(1+y)(1+z). Their sum minus 1 has numerator xy+yz+zx+2xyz-1. Since xyz=1, this becomes xy+yz+zx+1, which is positive because x,y,z are positive. Hence the sum is greater than 1, and in particular is at least 1."
+    },
+    {
+      "id": "al-09",
+      "subject": "Algebra",
+      "title": "A cubic with prescribed roots",
+      "difficulty": 6,
+      "complexity": "A",
+      "statement": "A real monic cubic has roots a,b,c and satisfies a+b+c=0 and a^2+b^2+c^2=6. Determine the largest possible value of abc.",
+      "skills": [
+        "Symmetric polynomials",
+        "Discriminant",
+        "Extremal equality"
+      ],
+      "solution": "From (a+b+c)^2=0 we get ab+bc+ca=-3. The roots are those of t^3-3t-abc=0. For three real roots, the cubic discriminant 108-27(abc)^2 must be nonnegative, so (abc)^2<=4. This bound is attained by roots 2,-1,-1 (whose sum is 0, squares sum to 6, product 2). The maximum is 2."
+    },
+    {
+      "id": "al-10",
+      "subject": "Algebra",
+      "title": "A functional equation on integers",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Find all functions f: Z -> Z such that f(m+n)=f(m)+f(n)+2mn for all integers m,n.",
+      "skills": [
+        "Functional equations",
+        "Additive functions",
+        "Substitution"
+      ],
+      "solution": "Put g(n)=f(n)-n^2. Since (m+n)^2=m^2+n^2+2mn, the equation becomes g(m+n)=g(m)+g(n). Every additive function on Z has g(n)=cn where c=g(1) is an integer. Conversely these work. Thus f(n)=n^2+cn for any integer c."
+    },
+    {
+      "id": "nu-01",
+      "subject": "Number Theory",
+      "title": "A simple divisor condition",
+      "difficulty": 1,
+      "complexity": "D",
+      "statement": "Find all positive integers n such that n+1 divides n^2+5.",
+      "skills": [
+        "Congruences",
+        "Divisors"
+      ],
+      "solution": "Modulo n+1, n is congruent to -1, so n^2+5 is congruent to 6. Hence n+1 divides 6. Since n+1>1, n+1 is 2,3, or 6, giving n=1,2,5."
+    },
+    {
+      "id": "nu-02",
+      "subject": "Number Theory",
+      "title": "A parity product",
+      "difficulty": 2,
+      "complexity": "D",
+      "statement": "Prove that the product of three consecutive integers is divisible by 6.",
+      "skills": [
+        "Divisibility",
+        "Parity"
+      ],
+      "solution": "Among three consecutive integers one is divisible by 3, and at least one is even. Since 2 and 3 are coprime, their product 6 divides the product."
+    },
+    {
+      "id": "nu-03",
+      "subject": "Number Theory",
+      "title": "A last digit",
+      "difficulty": 2,
+      "complexity": "C",
+      "statement": "Determine the last digit of 7^2026.",
+      "skills": [
+        "Modular arithmetic",
+        "Periodic sequences"
+      ],
+      "solution": "The powers of 7 modulo 10 cycle as 7,9,3,1 with period 4. Since 2026 is congruent to 2 modulo 4, the last digit is 9."
+    },
+    {
+      "id": "nu-04",
+      "subject": "Number Theory",
+      "title": "A gcd identity",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "Prove that gcd(n,n+1)=1 for every integer n.",
+      "skills": [
+        "Euclidean algorithm",
+        "Coprimality"
+      ],
+      "solution": "Any common divisor of n and n+1 divides their difference 1. Therefore the greatest common divisor is 1."
+    },
+    {
+      "id": "nu-05",
+      "subject": "Number Theory",
+      "title": "A prime divisor",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "Prove that if p is a prime greater than 3, then p^2-1 is divisible by 24.",
+      "skills": [
+        "Congruences",
+        "Factorization",
+        "Coprime moduli"
+      ],
+      "solution": "Since p is odd, p-1 and p+1 are consecutive even numbers, one divisible by 4; hence 8 divides their product. Also p is not divisible by 3, so p^2≡1 (mod 3). Thus 3 divides p^2-1. Coprimality of 8 and 3 gives divisibility by 24."
+    },
+    {
+      "id": "nu-06",
+      "subject": "Number Theory",
+      "title": "A divisor-count bound",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "Show that every positive integer n has at most 2√n positive divisors.",
+      "skills": [
+        "Divisor pairing",
+        "Bounding"
+      ],
+      "solution": "Pair each divisor d<=√n with n/d>=√n. There are at most floor(√n) choices for the smaller member and at most one unpaired divisor when n is a square. Thus the number is at most 2√n."
+    },
+    {
+      "id": "nu-07",
+      "subject": "Number Theory",
+      "title": "A congruence system",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "Find the least positive integer n satisfying n≡2 (mod 5) and n≡3 (mod 7).",
+      "skills": [
+        "Chinese remainder theorem",
+        "Residue search"
+      ],
+      "solution": "Numbers congruent to 2 modulo 5 are 2,7,12,17,22,...; modulo 7 these residues are 2,0,5,3,1,... . The first match is 17, so n=17."
+    },
+    {
+      "id": "nu-08",
+      "subject": "Number Theory",
+      "title": "A square modulo eight",
+      "difficulty": 5,
+      "complexity": "B",
+      "statement": "Prove that no integer n satisfies n^2=8k+7 for an integer k.",
+      "skills": [
+        "Quadratic residues",
+        "Modular obstruction"
+      ],
+      "solution": "Every integer square is congruent to 0,1, or 4 modulo 8: check even n=2m, distinguishing m even/odd, and odd n, whose square is 1 modulo 8. It can never be 7 modulo 8."
+    },
+    {
+      "id": "nu-09",
+      "subject": "Number Theory",
+      "title": "A prime-power equation",
+      "difficulty": 6,
+      "complexity": "A",
+      "statement": "Find all positive integers n for which n^2+n+1 is a power of 3.",
+      "skills": [
+        "Modular arithmetic",
+        "3-adic valuation",
+        "Factorization"
+      ],
+      "solution": "Modulo 3, n^2+n+1 is 0 only when n≡1 (mod 3), so write n=3a+1. Then n^2+n+1=3(3a^2+3a+1), and the factor in parentheses is congruent to 1 modulo 3. Thus the expression is divisible by 3 exactly once. It can be a power of 3 only if it equals 3, giving n^2+n+1=3 and n=1."
+    },
+    {
+      "id": "nu-10",
+      "subject": "Number Theory",
+      "title": "A prime gap argument",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Prove that there are infinitely many primes congruent to 3 modulo 4.",
+      "skills": [
+        "Euclid's proof",
+        "Prime factorization",
+        "Congruences"
+      ],
+      "solution": "Suppose the primes congruent to 3 mod 4 are p1,...,pr. Let N=4p1...pr-1. Then N≡3 mod 4 and is not divisible by any pi. In the prime factorization of N, at least one prime factor is 3 mod 4, because a product of primes all congruent to 1 mod 4 is 1 mod 4, and an even number of factors congruent to 3 mod 4 also gives 1 mod 4. This new prime is not in the list, contradiction."
+    },
+    {
+      "id": "co-01",
+      "subject": "Combinatorics",
+      "title": "Counting handshakes",
+      "difficulty": 1,
+      "complexity": "D",
+      "statement": "At a gathering of 8 people, every pair of people shakes hands exactly once. How many handshakes occur?",
+      "skills": [
+        "Combinations",
+        "Double counting"
+      ],
+      "solution": "Each handshake corresponds to an unordered pair, so the number is C(8,2)=8·7/2=28."
+    },
+    {
+      "id": "co-02",
+      "subject": "Combinatorics",
+      "title": "A parity grid",
+      "difficulty": 2,
+      "complexity": "D",
+      "statement": "A rectangle is divided into m by n unit cells. Each cell is red or blue. If every row contains an even number of red cells, prove that the total number of red cells is even.",
+      "skills": [
+        "Parity",
+        "Double counting"
+      ],
+      "solution": "Count red cells row by row. Each row contributes an even number, and a sum of even integers is even."
+    },
+    {
+      "id": "co-03",
+      "subject": "Combinatorics",
+      "title": "A pigeonhole guarantee",
+      "difficulty": 2,
+      "complexity": "C",
+      "statement": "How many integers must be chosen from {1,2,...,10} to guarantee that two chosen integers have sum 11?",
+      "skills": [
+        "Pigeonhole principle",
+        "Extremal construction"
+      ],
+      "solution": "Partition the set into five complementary pairs {1,10},{2,9},{3,8},{4,7},{5,6}. Choosing six integers forces two from the same pair by the pigeonhole principle. Five choices can avoid this by taking one from each pair."
+    },
+    {
+      "id": "co-04",
+      "subject": "Combinatorics",
+      "title": "A path count",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "How many shortest paths are there from (0,0) to (4,3) using only unit steps right and up?",
+      "skills": [
+        "Binomial coefficients",
+        "Path encoding"
+      ],
+      "solution": "Every shortest path consists of four R steps and three U steps in some order. Choose the three positions of U among seven positions: C(7,3)=35."
+    },
+    {
+      "id": "co-05",
+      "subject": "Combinatorics",
+      "title": "A subset parity fact",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "Prove that among any five integers, two have a difference divisible by 4.",
+      "skills": [
+        "Pigeonhole principle",
+        "Modular classes"
+      ],
+      "solution": "There are only four residue classes modulo 4. By the pigeonhole principle, two of the five integers share a residue; their difference is divisible by 4."
+    },
+    {
+      "id": "co-06",
+      "subject": "Combinatorics",
+      "title": "A tournament score",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "In a tournament where every pair of players plays once, prove that the sum of all players' scores (wins) is n(n-1)/2.",
+      "skills": [
+        "Double counting",
+        "Tournament graphs"
+      ],
+      "solution": "Each match contributes exactly one win to exactly one player. There are C(n,2)=n(n-1)/2 matches, so the total number of wins equals that count."
+    },
+    {
+      "id": "co-07",
+      "subject": "Combinatorics",
+      "title": "A no-adjacent selection",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "How many subsets of {1,2,3,4,5} contain no two consecutive integers?",
+      "skills": [
+        "Recurrence",
+        "Casework"
+      ],
+      "solution": "Let a_n be the number for {1,...,n}. Subsets omitting n are counted by a_(n-1); subsets containing n must omit n-1 and correspond to a_(n-2). Thus a_n=a_(n-1)+a_(n-2), with a_0=1,a_1=2. Hence a_2=3,a_3=5,a_4=8,a_5=13."
+    },
+    {
+      "id": "co-08",
+      "subject": "Combinatorics",
+      "title": "A handshake parity",
+      "difficulty": 5,
+      "complexity": "B",
+      "statement": "Prove that in every finite graph, the number of vertices of odd degree is even.",
+      "skills": [
+        "Handshaking lemma",
+        "Parity"
+      ],
+      "solution": "The sum of all vertex degrees equals twice the number of edges, hence is even. A sum of integers is even exactly when it contains an even number of odd summands. Therefore the number of odd-degree vertices is even."
+    },
+    {
+      "id": "co-09",
+      "subject": "Combinatorics",
+      "title": "A colouring of a cycle",
+      "difficulty": 6,
+      "complexity": "A",
+      "statement": "A cycle has n labelled vertices. Each vertex is coloured red or blue. How many colourings have no two adjacent red vertices?",
+      "skills": [
+        "Recurrence",
+        "Cycle decomposition"
+      ],
+      "solution": "Let a_n be the count for a path of n vertices: a_n=a_(n-1)+a_(n-2), with a_0=1,a_1=2. For a cycle, split by the colour of vertex 1. If it is blue, the remaining n-1 vertices form a path, giving a_(n-1). If red, its two neighbours are blue and the remaining n-3 vertices form a path, giving a_(n-3). Total a_(n-1)+a_(n-3), for n>=3."
+    },
+    {
+      "id": "co-10",
+      "subject": "Combinatorics",
+      "title": "A repeated subset residue",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Given any 6 integers, prove that some nonempty subset has sum divisible by 6.",
+      "skills": [
+        "Pigeonhole principle",
+        "Partial sums",
+        "Modular arithmetic"
+      ],
+      "solution": "Arrange the six integers as a_1,...,a_6 and consider the six partial sums s_k=a_1+...+a_k modulo 6. If any s_k is 0, the first k terms form the required subset. Otherwise the six partial sums are six nonzero residues, so two are equal. Their difference is a consecutive nonempty block whose sum is divisible by 6."
+    },
+    {
+      "id": "ge-01",
+      "subject": "Geometry",
+      "title": "Angles in a triangle",
+      "difficulty": 1,
+      "complexity": "D",
+      "statement": "In triangle ABC, angle A=50° and angle B=60°. Find angle C.",
+      "skills": [
+        "Angle sum",
+        "Triangle geometry"
+      ],
+      "solution": "The interior angles sum to 180°, so C=180°-50°-60°=70°."
+    },
+    {
+      "id": "ge-02",
+      "subject": "Geometry",
+      "title": "An isosceles triangle",
+      "difficulty": 2,
+      "complexity": "D",
+      "statement": "Triangle ABC has AB=AC and angle A=40°. Find angles B and C.",
+      "skills": [
+        "Isosceles triangles",
+        "Angle chasing"
+      ],
+      "solution": "Base angles are equal. Thus B=C=(180°-40°)/2=70°."
+    },
+    {
+      "id": "ge-03",
+      "subject": "Geometry",
+      "title": "A circle chord",
+      "difficulty": 2,
+      "complexity": "C",
+      "statement": "A circle has radius 5. A chord is 6 units long. Find the distance from the centre to the chord.",
+      "skills": [
+        "Pythagorean theorem",
+        "Circle geometry"
+      ],
+      "solution": "The perpendicular from the centre bisects the chord. A right triangle has hypotenuse 5 and one leg 3, so the distance is √(25-9)=4."
+    },
+    {
+      "id": "ge-04",
+      "subject": "Geometry",
+      "title": "A median area ratio",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "Prove that a median of a triangle divides it into two triangles of equal area.",
+      "skills": [
+        "Area ratios",
+        "Medians"
+      ],
+      "solution": "The two smaller triangles share the same altitude to the median's line, and their bases are the two equal halves of the opposite side. Their areas are therefore equal."
+    },
+    {
+      "id": "ge-05",
+      "subject": "Geometry",
+      "title": "A cyclic quadrilateral",
+      "difficulty": 3,
+      "complexity": "C",
+      "statement": "ABCD is cyclic. If angle ABC=72°, find angle ADC.",
+      "skills": [
+        "Cyclic quadrilaterals",
+        "Angle chasing"
+      ],
+      "solution": "Opposite angles of a cyclic quadrilateral are supplementary, so angle ADC=180°-72°=108°."
+    },
+    {
+      "id": "ge-06",
+      "subject": "Geometry",
+      "title": "A tangent-radius fact",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "A line is tangent to a circle with centre O at T. Prove that OT is perpendicular to the tangent line.",
+      "skills": [
+        "Circle tangents",
+        "Perpendicular distance"
+      ],
+      "solution": "The radius to the point of tangency is perpendicular to the tangent. Otherwise, the perpendicular from O to the line would be shorter than OT and would lie inside the circle, implying the line intersects the circle at two points, contradicting tangency."
+    },
+    {
+      "id": "ge-07",
+      "subject": "Geometry",
+      "title": "A right-triangle altitude",
+      "difficulty": 4,
+      "complexity": "B",
+      "statement": "In right triangle ABC with right angle C, altitude CD meets hypotenuse AB at D. Prove that AC^2=AB·AD.",
+      "skills": [
+        "Similarity",
+        "Metric relations"
+      ],
+      "solution": "Triangles ACD and ABC are similar: both are right-angled and share angle A. Corresponding sides give AC/AB=AD/AC, hence AC^2=AB·AD."
+    },
+    {
+      "id": "ge-08",
+      "subject": "Geometry",
+      "title": "An angle bisector ratio",
+      "difficulty": 5,
+      "complexity": "B",
+      "statement": "In triangle ABC, AD bisects angle A and meets BC at D. Prove that BD/DC=AB/AC.",
+      "skills": [
+        "Area method",
+        "Angle bisector theorem"
+      ],
+      "solution": "Triangles ABD and ACD have the same altitude from A to BC. Their area ratio is BD/DC. Using the area formula with included angles, [ABD]/[ACD]=(AB·AD·sin∠BAD)/(AC·AD·sin∠CAD)=AB/AC because the two angles are equal. Hence the required ratio follows."
+    },
+    {
+      "id": "ge-09",
+      "subject": "Geometry",
+      "title": "A nine-point distance",
+      "difficulty": 6,
+      "complexity": "A",
+      "statement": "In triangle ABC, let M be the midpoint of BC and let O be the circumcentre. Prove that OM^2=R^2-(BC/2)^2, where R is the circumradius.",
+      "skills": [
+        "Chord geometry",
+        "Pythagorean theorem"
+      ],
+      "solution": "The perpendicular from O to chord BC bisects BC at M. In the right triangle formed by O, M, and an endpoint B, OB=R and MB=BC/2. Pythagoras gives OM^2=R^2-(BC/2)^2."
+    },
+    {
+      "id": "ge-10",
+      "subject": "Geometry",
+      "title": "A cyclicity criterion",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Let P be a point outside a circle, and let two secants PAB and PCD intersect the circle at A,B and C,D respectively, with A,C nearer to P. Prove PA·PB=PC·PD.",
+      "skills": [
+        "Power of a point",
+        "Similar triangles"
+      ],
+      "solution": "By the power-of-a-point theorem, the products of the distances from P to the two intersections on any secant are equal. One proof uses triangles PAC and PDB: their included angles at P are equal, and angles PCA and PBD are equal because they subtend the same arc. Thus the triangles are similar, giving PA/PD=PC/PB and hence PA·PB=PC·PD."
+    },
+    {
+      "id": "al-11",
+      "subject": "Algebra",
+      "title": "A constrained quartic",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "For real x,y,z with x+y+z=0 and x^2+y^2+z^2=6, determine the maximum of xyz.",
+      "skills": [
+        "Symmetric polynomials",
+        "Discriminant",
+        "Extremal equality"
+      ],
+      "solution": "As in the cubic-root argument, xy+yz+zx=-3 and x,y,z are real roots of t^3-3t-xyz. The discriminant condition gives |xyz|<=2. Equality is attained at (2,-1,-1), so the maximum is 2."
+    },
+    {
+      "id": "al-12",
+      "subject": "Algebra",
+      "title": "A polynomial fixed by squaring",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Find all real polynomials P satisfying P(x)^2=P(x^2) for every real x, under the additional condition that P has no nonzero complex roots and P(1)=1.",
+      "skills": [
+        "Polynomial identities",
+        "Coefficient comparison"
+      ],
+      "solution": "Because P has no nonzero complex roots, the fundamental theorem of algebra implies P(x)=c x^n for some real constant c and nonnegative integer n (including n=0 for a constant polynomial). The condition P(1)=1 gives c=1. Conversely P(x)=x^n satisfies P(x)^2=x^(2n)=P(x^2). Thus the solutions are exactly P(x)=x^n for n=0,1,2,... ."
+    },
+    {
+      "id": "nu-11",
+      "subject": "Number Theory",
+      "title": "A sum of two squares obstruction",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Prove that a prime p congruent to 3 modulo 4 cannot be expressed as x^2+y^2 for integers x,y.",
+      "skills": [
+        "Quadratic residues",
+        "Modular obstruction"
+      ],
+      "solution": "Squares modulo 4 are 0 or 1. A sum of two squares can be 3 modulo 4 only if both squares are odd? Odd squares are 1, and 1+1=2; the possible sums are 0,1,2 modulo 4, never 3. Since p≡3 mod4, no representation exists."
+    },
+    {
+      "id": "nu-12",
+      "subject": "Number Theory",
+      "title": "A divisibility chain",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Let a,b be positive integers with gcd(a,b)=1. Prove that if a divides b^2, then a=1.",
+      "skills": [
+        "Prime factorization",
+        "Coprimality"
+      ],
+      "solution": "Since gcd(a,b)=1, every prime divisor of a is coprime to b. But a|b^2 means every prime factor of a divides b, a contradiction unless a has no prime factors. Thus a=1."
+    },
+    {
+      "id": "nu-13",
+      "subject": "Number Theory",
+      "title": "A factorial valuation",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Prove that for every prime p, p divides (p-1)!+1 if and only if p=2 or p is odd and Wilson's congruence is applied in the form (p-1)!≡-1 (mod p).",
+      "skills": [
+        "Wilson's theorem",
+        "Modular arithmetic"
+      ],
+      "solution": "For prime p, Wilson's theorem states (p-1)!≡-1 (mod p), so p divides (p-1)!+1. Conversely, the statement is restricted to primes and therefore follows directly from Wilson. The p=2 case is 1!+1=2."
+    },
+    {
+      "id": "co-11",
+      "subject": "Combinatorics",
+      "title": "A monotone subsequence",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Prove that every sequence of 10 distinct real numbers contains an increasing subsequence of length 4 or a decreasing subsequence of length 4.",
+      "skills": [
+        "Erdős–Szekeres",
+        "Pigeonhole principle"
+      ],
+      "solution": "For each term assign (I,D), the lengths of the longest increasing and decreasing subsequences ending there. If neither length 4 occurs, each coordinate is in {1,2,3}, so only 9 pairs exist. For i<j, distinctness implies either a_i<a_j, forcing I_j>I_i, or a_i>a_j, forcing D_j>D_i. Thus pairs are distinct, contradiction among 10 terms."
+    },
+    {
+      "id": "co-12",
+      "subject": "Combinatorics",
+      "title": "A graph degree bound",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Prove that every simple graph with n vertices and more than (n-1)(n-2)/2 edges is connected.",
+      "skills": [
+        "Extremal graph theory",
+        "Edge counting"
+      ],
+      "solution": "If disconnected, its components have sizes a and n-a at minimum across a nontrivial partition. The number of edges is at most C(a,2)+C(n-a,2), maximized for a=1 or n-1, giving C(n-1,2)=(n-1)(n-2)/2. More edges therefore forces connectedness."
+    },
+    {
+      "id": "ge-11",
+      "subject": "Geometry",
+      "title": "A parallelogram diagonal",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Prove that the diagonals of a parallelogram bisect each other.",
+      "skills": [
+        "Parallel lines",
+        "Triangle congruence"
+      ],
+      "solution": "Let ABCD be a parallelogram and let diagonals AC and BD meet at O. Since AB parallel CD, angles BAO and DCO are equal; similarly, angles ABO and CDO are equal. Also AB=CD. Thus triangles AOB and COD are congruent by ASA, so AO=OC and BO=OD."
+    },
+    {
+      "id": "ge-12",
+      "subject": "Geometry",
+      "title": "A cyclic angle relation",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "Let ABC be an acute triangle and let D be the foot of the altitude from A to BC. Prove that AB^2-AC^2=BD^2-CD^2.",
+      "skills": [
+        "Pythagorean theorem",
+        "Metric identities"
+      ],
+      "solution": "By Pythagoras, AB^2=AD^2+BD^2 and AC^2=AD^2+CD^2. Subtracting yields the result."
+    },
+    {
+      "id": "ge-13",
+      "subject": "Geometry",
+      "title": "A median-length identity",
+      "difficulty": 7,
+      "complexity": "A",
+      "statement": "In triangle ABC, let M be the midpoint of BC. Prove that AB^2+AC^2=2(AM^2+BM^2).",
+      "skills": [
+        "Vector geometry",
+        "Parallelogram identity"
+      ],
+      "solution": "Use vectors with M as origin. Let vectors to B,C be v,-v and to A be u. Then AB^2+AC^2=|u-v|^2+|u+v|^2=2|u|^2+2|v|^2 by the parallelogram identity. Since |u|=AM and |v|=BM, the result follows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "International Mathematical Olympiad official problem archive",
+      "year": "1959–2026",
+      "url": "https://www.imo-official.org/problems/",
+      "note": "Used to review olympiad problem styles and topic coverage; all questions in this set are independently composed."
+    },
+    {
+      "title": "MOHS Olympiad Problem Browser",
+      "year": "2026",
+      "url": "https://rhlxch.github.io/mohs/",
+      "note": "Used as a topic and difficulty reference; no problem statement is reproduced."
+    },
+    {
+      "title": "Indonesian OSK/OSP/OSN Contest Collections",
+      "year": "2020–2026",
+      "url": "https://wildan-wicaksono.github.io/portfolio/Contest-Collection/",
+      "note": "Used as local competition context; all questions are independently composed."
+    }
+  ]
+}
