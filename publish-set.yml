@@ -1,0 +1,42 @@
+name: Validate and publish Olympiad sets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/sets/*.json"
+      - "scripts/update_manifest.py"
+      - ".github/workflows/publish-set.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Validate sets and rebuild manifest
+        run: python scripts/update_manifest.py
+
+      - name: Commit updated manifest
+        run: |
+          if git diff --quiet -- data/manifest.json; then
+            echo "Manifest is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/manifest.json
+          git commit -m "Update Olympiad set manifest"
+          git push
