@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Published Olympiad Hub daily sets. Add each daily JSON file under data/sets/ and list it here.",
+  "sets": []
+}
