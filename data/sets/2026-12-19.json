@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-19",
+  "title": "Olympiad Hub Publishing Test — 19 December 2026",
+  "problems": [
+    {
+      "id": "sample-al-01",
+      "subject": "Algebra",
+      "title": "A simple quadratic identity",
+      "difficulty": 2,
+      "complexity": "D",
+      "statement": "Let x and y be real numbers such that x+y=7 and xy=10. Find x²+y².",
+      "skills": ["Symmetric identities", "Algebraic manipulation"],
+      "hints": [
+        "Start with the identity relating x²+y², (x+y)², and xy.",
+        "Expand (x+y)² and substitute the two given values."
+      ],
+      "solution": "Using x²+y²=(x+y)²−2xy, we obtain 7²−2(10)=49−20=29."
+    },
+    {
+      "id": "sample-nt-01",
+      "subject": "Number Theory",
+      "title": "A divisibility observation",
+      "difficulty": 2,
+      "complexity": "D",
+      "statement": "Prove that the square of every odd integer is congruent to 1 modulo 8.",
+      "skills": ["Modular arithmetic", "Parity"],
+      "hints": [
+        "Write the odd integer in the form 2k+1.",
+        "Expand its square and examine the result modulo 8."
+      ],
+      "solution": "Let n=2k+1. Then n²=4k(k+1)+1. Since k and k+1 are consecutive, their product is even, so 8 divides 4k(k+1). Hence n²≡1 (mod 8)."
+    },
+    {
+      "id": "sample-co-01",
+      "subject": "Combinatorics",
+      "title": "Choosing a committee",
+      "difficulty": 2,
+      "complexity": "C",
+      "statement": "A club has 6 members. How many different committees of 2 members can be formed?",
+      "skills": ["Combinations", "Counting unordered pairs"],
+      "hints": [
+        "Does the order in which the two members are selected matter?",
+        "Count ordered selections first, then account for repeated counting."
+      ],
+      "solution": "There are 6·5 ordered selections. Each committee is counted twice, so the number is 6·5/2=15."
+    },
+    {
+      "id": "sample-ge-01",
+      "subject": "Geometry",
+      "title": "The angle bisector",
+      "difficulty": 2,
+      "complexity": "D",
+      "statement": "In triangle ABC, angle A is 80°. The angles B and C are equal. Find angle B.",
+      "skills": ["Triangle angle sum", "Isosceles triangles"],
+      "hints": [
+        "Recall the sum of the interior angles of a triangle.",
+        "Let each of angles B and C be x and form an equation."
+      ],
+      "solution": "Since B=C=x, we have 80°+x+x=180°. Thus 2x=100° and angle B=50°."
+    }
+  ],
+  "sources": []
+}
