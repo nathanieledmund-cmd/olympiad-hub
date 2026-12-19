@@ -2,6 +2,11 @@
   "schema_version": 1,
   "sets": [
     {
+      "date": "2026-12-19",
+      "title": "Olympiad Hub Publishing Test — 19 December 2026",
+      "file": "2026-12-19.json"
+    },
+    {
       "date": "2026-12-17",
       "title": "Daily Olympiad Set — 17 December 2026 (Regenerated)",
       "file": "2026-12-17.json"
