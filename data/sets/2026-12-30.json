@@ -1,0 +1,876 @@
+{
+  "date": "2026-12-30",
+  "title": "Olympiad Hub — Daily Set — 30 December 2026",
+  "problems": [
+    {
+      "id": "alg-01",
+      "subject": "Algebra",
+      "title": "A Difference of Squares",
+      "difficulty": 1,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "For real numbers x and y, prove that x^2 + y^2 >= 2xy. Determine when equality holds.",
+      "skills": [
+        "squares",
+        "basic inequalities"
+      ],
+      "hints": [
+        "Move every term to one side.",
+        "Try to express the result as a square."
+      ],
+      "solution": "Subtract 2xy from the left side: x^2 - 2xy + y^2 = (x-y)^2. A square is nonnegative, so the inequality holds. Equality occurs exactly when x=y."
+    },
+    {
+      "id": "alg-02",
+      "subject": "Algebra",
+      "title": "A Symmetric System",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Find all ordered pairs of real numbers (x,y) satisfying x+y=7 and xy=10.",
+      "skills": [
+        "quadratic equations",
+        "symmetric expressions"
+      ],
+      "hints": [
+        "Treat x and y as the roots of a quadratic.",
+        "Use the sum and product of roots."
+      ],
+      "solution": "The numbers x and y are roots of t^2-7t+10=0. Factoring gives (t-5)(t-2)=0, so the ordered pairs are (2,5) and (5,2)."
+    },
+    {
+      "id": "alg-03",
+      "subject": "Algebra",
+      "title": "A Cubic Identity",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "If real numbers x,y,z satisfy x+y+z=0, prove that x^3+y^3+z^3=3xyz.",
+      "skills": [
+        "factorization",
+        "symmetric identities"
+      ],
+      "hints": [
+        "Recall the factorization of x^3+y^3+z^3-3xyz.",
+        "Use the condition on the sum."
+      ],
+      "solution": "Use x^3+y^3+z^3-3xyz=(x+y+z)(x^2+y^2+z^2-xy-yz-zx). Since x+y+z=0, the left side is zero."
+    },
+    {
+      "id": "alg-04",
+      "subject": "Algebra",
+      "title": "A Reciprocal Inequality",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "For positive real numbers a and b, prove (a+b)(1/a+1/b) >= 4.",
+      "skills": [
+        "AM-GM",
+        "algebraic inequalities"
+      ],
+      "hints": [
+        "Expand the product.",
+        "Use a/b+b/a >= 2."
+      ],
+      "solution": "(a+b)(1/a+1/b)=2+a/b+b/a. By AM-GM, a/b+b/a >= 2, hence the product is at least 4. Equality holds when a=b."
+    },
+    {
+      "id": "alg-05",
+      "subject": "Algebra",
+      "title": "Roots of a Quadratic",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Solve t^2-5t+6=0 over the real numbers.",
+      "skills": [
+        "factorization",
+        "quadratic equations"
+      ],
+      "hints": [
+        "Find two integers whose product is 6 and sum is 5.",
+        "Factor the quadratic."
+      ],
+      "solution": "We have t^2-5t+6=(t-2)(t-3). Thus t=2 or t=3."
+    },
+    {
+      "id": "alg-06",
+      "subject": "Algebra",
+      "title": "A Linear Recurrence",
+      "difficulty": 4,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "A sequence is defined by a_1=1 and a_(n+1)=2a_n+3 for n>=1. Find a formula for a_n and prove it by induction.",
+      "skills": [
+        "recurrences",
+        "induction"
+      ],
+      "hints": [
+        "Try shifting the sequence by a constant so the recurrence becomes geometric.",
+        "Check the first term and then use induction."
+      ],
+      "solution": "Set b_n=a_n+3. Then b_(n+1)=2a_n+6=2b_n and b_1=4. Hence b_n=4*2^(n-1)=2^(n+1), so a_n=2^(n+1)-3. The formula gives 1 at n=1. If it holds at n, then a_(n+1)=2(2^(n+1)-3)+3=2^(n+2)-3, completing induction."
+    },
+    {
+      "id": "alg-07",
+      "subject": "Algebra",
+      "title": "A Product Constraint",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "For positive real numbers x,y,z with xyz=1, prove (1+x)(1+y)(1+z) >= 8.",
+      "skills": [
+        "AM-GM",
+        "positive variables"
+      ],
+      "hints": [
+        "Apply AM-GM separately to 1+x, 1+y, and 1+z.",
+        "Use xyz=1."
+      ],
+      "solution": "By AM-GM, 1+x >= 2*sqrt(x), and similarly for y,z. Multiplying gives (1+x)(1+y)(1+z) >= 8*sqrt(xyz)=8. Equality holds at x=y=z=1."
+    },
+    {
+      "id": "alg-08",
+      "subject": "Algebra",
+      "title": "An Additive and Square-Preserving Map",
+      "difficulty": 7,
+      "complexity": "A",
+      "category": "normal",
+      "statement": "Let f:R->R satisfy f(x+y)=f(x)+f(y) and f(x^2)=f(x)^2 for all real x,y. Determine all such functions.",
+      "skills": [
+        "functional equations",
+        "polarization",
+        "order and monotonicity"
+      ],
+      "hints": [
+        "Use the square identity for x+y to derive a product rule.",
+        "Show that either f is zero or f(1)=1; in the latter case prove monotonicity.",
+        "Use rational bounds to determine f at every real number."
+      ],
+      "solution": "Polarization gives f((x+y)^2)=f(x+y)^2. Expanding both sides with additivity and f(t^2)=f(t)^2 yields 2f(xy)=2f(x)f(y), hence f(xy)=f(x)f(y). Also f(1)=f(1^2)=f(1)^2, so f(1) is 0 or 1. If f(1)=0, then f(x)=f(x*1)=f(x)f(1)=0 for every x, giving the zero function. Otherwise f(1)=1. If x>0, write x=t^2; then f(x)=f(t)^2>=0. Thus f is nondecreasing, because u<v implies f(v)-f(u)=f(v-u)>=0. Additivity and f(1)=1 give f(q)=q for every rational q. For any real x, choose rationals r<x<s. Monotonicity gives r=f(r)<=f(x)<=f(s)=s. Taking rational bounds arbitrarily close to x proves f(x)=x. The only solutions are f(x)=0 and f(x)=x."
+    },
+    {
+      "id": "alg-09",
+      "subject": "Algebra",
+      "title": "Integer-Valued Divisibility",
+      "difficulty": 7,
+      "complexity": "A",
+      "category": "extra_hard",
+      "statement": "Determine all polynomials P(x) with integer coefficients such that P(n) divides n^2+1 for every integer n.",
+      "skills": [
+        "polynomial growth",
+        "integer divisibility",
+        "finite differences"
+      ],
+      "hints": [
+        "Compare the growth of P(n) with n^2+1 to bound the degree.",
+        "For degree two, examine the integer quotient as n tends to infinity.",
+        "For degree one, use polynomial division and the fact that the quotient is an integer for every n."
+      ],
+      "solution": "The solutions are P=1, P=-1, P=x^2+1, and P=-(x^2+1). Since P(n) is never zero, if deg P>=3 then |P(n)|>n^2+1 for all sufficiently large |n|, impossible for a nonzero divisor. Hence deg P<=2. If P is constant k, taking n=0 and n=1 shows k divides both 1 and 2, so k=+/-1. If P=an^2+bn+c has degree two, the integer q_n=(n^2+1)/P(n) tends to 1/a. An integer sequence converging to a finite limit must eventually be constant; therefore n^2+1=qP(n) for all sufficiently large n and hence as polynomials. Comparing coefficients gives qa=1, qb=0, qc=1, so P=+(x^2+1) or -(x^2+1). Finally suppose P(n)=bn+c with b nonzero. Polynomial division gives q_n=n/b-c/b^2+(b^2+c^2)/(b^2(bn+c)). The final term tends to zero. If |b|>1, there is a residue class n modulo b^2 for which bn-c is not divisible by b^2; along that infinite class the first two terms stay a fixed positive distance from every integer, contradicting that q_n is an integer. If b=+/-1, the first two terms are integers, so the nonzero final term would have to be an integer tending to zero, impossible. No linear polynomial works."
+    },
+    {
+      "id": "com-01",
+      "subject": "Combinatorics",
+      "title": "Counting Subsets",
+      "difficulty": 1,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "How many subsets does a set with four distinct elements have? Explain your count.",
+      "skills": [
+        "subset counting",
+        "product rule"
+      ],
+      "hints": [
+        "Each element has two independent choices.",
+        "Multiply the number of choices."
+      ],
+      "solution": "For each of the four elements, choose whether it is included or excluded. There are 2*2*2*2=2^4=16 subsets."
+    },
+    {
+      "id": "com-02",
+      "subject": "Combinatorics",
+      "title": "Choosing a Committee",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "How many different committees of three people can be chosen from eight people?",
+      "skills": [
+        "binomial coefficients",
+        "combinations"
+      ],
+      "hints": [
+        "Order within a committee does not matter.",
+        "Use the combination formula."
+      ],
+      "solution": "The number is C(8,3)=8*7*6/(3*2*1)=56."
+    },
+    {
+      "id": "com-03",
+      "subject": "Combinatorics",
+      "title": "A Remainder Pigeonhole",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "Show that among any 13 integers, there are two whose difference is divisible by 12.",
+      "skills": [
+        "pigeonhole principle",
+        "modular arithmetic"
+      ],
+      "hints": [
+        "Classify integers by their remainders modulo 12.",
+        "There are fewer remainder classes than integers."
+      ],
+      "solution": "There are 12 possible remainders modulo 12. Placing 13 integers into these 12 classes forces two into the same class. Their difference is therefore divisible by 12."
+    },
+    {
+      "id": "com-04",
+      "subject": "Combinatorics",
+      "title": "Monotone Grid Paths",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "A path starts at (0,0) and ends at (3,2), using only unit steps right and up. How many such paths are there?",
+      "skills": [
+        "binomial coefficients",
+        "lattice paths"
+      ],
+      "hints": [
+        "Every path has five steps in total.",
+        "Choose which two of the five positions are upward steps."
+      ],
+      "solution": "Each path consists of three right steps and two up steps. Choosing the two positions of the up steps determines the path, giving C(5,2)=10."
+    },
+    {
+      "id": "com-05",
+      "subject": "Combinatorics",
+      "title": "Binary Strings Without Adjacent Ones",
+      "difficulty": 4,
+      "complexity": "B",
+      "category": "normal",
+      "statement": "Let a_n be the number of binary strings of length n with no two consecutive 1s. Prove that a_n=a_(n-1)+a_(n-2) for n>=2, with a_0=1 and a_1=2.",
+      "skills": [
+        "recurrence",
+        "case analysis"
+      ],
+      "hints": [
+        "Partition strings according to their first symbol.",
+        "If the first symbol is 1, what must the second symbol be?"
+      ],
+      "solution": "A valid string either begins with 0, followed by any valid string of length n-1, or begins with 10, followed by any valid string of length n-2. These cases are disjoint and exhaustive, so a_n=a_(n-1)+a_(n-2). The empty string gives a_0=1 and the strings 0,1 give a_1=2."
+    },
+    {
+      "id": "com-06",
+      "subject": "Combinatorics",
+      "title": "Parity of Odd Degrees",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "Prove that every finite undirected graph has an even number of vertices of odd degree.",
+      "skills": [
+        "handshaking lemma",
+        "parity"
+      ],
+      "hints": [
+        "Count incidences of vertices and edges.",
+        "Use the fact that the sum of all degrees is twice the number of edges."
+      ],
+      "solution": "The sum of the vertex degrees is 2|E|, which is even. A sum of integers is even exactly when it contains an even number of odd summands. Thus the number of odd-degree vertices is even."
+    },
+    {
+      "id": "com-07",
+      "subject": "Combinatorics",
+      "title": "Onto Functions",
+      "difficulty": 4,
+      "complexity": "B",
+      "category": "normal",
+      "statement": "How many functions from a three-element set onto a two-element set are there?",
+      "skills": [
+        "inclusion-exclusion",
+        "functions"
+      ],
+      "hints": [
+        "Count all functions first.",
+        "Subtract the two constant functions."
+      ],
+      "solution": "There are 2^3=8 functions in total. Exactly two are not onto: the two constant functions. Hence there are 8-2=6 onto functions."
+    },
+    {
+      "id": "com-08",
+      "subject": "Combinatorics",
+      "title": "A Monotone Subsequence",
+      "difficulty": 6,
+      "complexity": "A",
+      "category": "normal",
+      "statement": "Prove that every sequence of n^2+1 distinct real numbers contains either an increasing subsequence of length n+1 or a decreasing subsequence of length n+1.",
+      "skills": [
+        "pigeonhole principle",
+        "subsequences",
+        "Erdos-Szekeres argument"
+      ],
+      "hints": [
+        "At each position, record the longest increasing and decreasing subsequence ending there.",
+        "Show that no two positions can have the same pair of recorded lengths.",
+        "Count the possible pairs if both lengths are at most n."
+      ],
+      "solution": "For each index i, let p_i be the maximum length of an increasing subsequence ending at i, and q_i the maximum length of a decreasing subsequence ending at i. If i<j, then the terms are distinct. If a_i<a_j, an increasing subsequence ending at i can be extended by a_j, so p_j>p_i. If a_i>a_j, a decreasing subsequence ending at i can be extended, so q_j>q_i. Thus the pairs (p_i,q_i) are all distinct. If neither desired subsequence exists, then 1<=p_i,q_i<=n, giving at most n^2 possible pairs. But there are n^2+1 indices, a contradiction."
+    },
+    {
+      "id": "com-09",
+      "subject": "Combinatorics",
+      "title": "Sperner's Theorem",
+      "difficulty": 7,
+      "complexity": "A",
+      "category": "extra_hard",
+      "statement": "Let F be a family of subsets of [n]={1,2,...,n} such that no member of F is contained in another distinct member. Prove that |F|<=C(n,floor(n/2)).",
+      "skills": [
+        "antichains",
+        "permutation counting",
+        "double counting"
+      ],
+      "hints": [
+        "Count permutations whose initial segments include a fixed set S.",
+        "An antichain can contribute at most one initial segment to each permutation.",
+        "Sum the resulting inequalities over all S in F."
+      ],
+      "solution": "For a set S of size k, exactly k!(n-k)! permutations have S as the set of their first k entries. A permutation can have at most one initial segment belonging to F, since initial segments are nested and F is an antichain. Counting pairs (S, permutation) therefore gives sum_{S in F} |S|!(n-|S|)! <= n!. Divide by n! to obtain sum_{S in F} 1/C(n,|S|)<=1. Since C(n,k)<=C(n,floor(n/2)) for every k, each summand is at least 1/C(n,floor(n/2)). Thus |F|/C(n,floor(n/2))<=1, as required. Equality is attained by all subsets of size floor(n/2)."
+    },
+    {
+      "id": "num-01",
+      "subject": "Number Theory",
+      "title": "Euclid's Algorithm",
+      "difficulty": 1,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Find gcd(84,30), showing the Euclidean algorithm steps.",
+      "skills": [
+        "greatest common divisor",
+        "Euclidean algorithm"
+      ],
+      "hints": [
+        "Repeatedly divide and keep the remainder.",
+        "The last nonzero remainder is the gcd."
+      ],
+      "solution": "84=2*30+24, 30=1*24+6, and 24=4*6. Hence gcd(84,30)=6."
+    },
+    {
+      "id": "num-02",
+      "subject": "Number Theory",
+      "title": "Squares Modulo Four",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Prove that the square of every integer is congruent to either 0 or 1 modulo 4.",
+      "skills": [
+        "parity",
+        "modular arithmetic"
+      ],
+      "hints": [
+        "Separate even and odd integers.",
+        "Write an even number as 2k and an odd number as 2k+1."
+      ],
+      "solution": "If n=2k, then n^2=4k^2 is 0 modulo 4. If n=2k+1, then n^2=4k(k+1)+1 is 1 modulo 4."
+    },
+    {
+      "id": "num-03",
+      "subject": "Number Theory",
+      "title": "Euclid's Lemma",
+      "difficulty": 2,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "Let p be prime. Prove that if p divides a^2, then p divides a.",
+      "skills": [
+        "prime divisibility",
+        "Euclid's lemma"
+      ],
+      "hints": [
+        "Use the fact that a prime dividing a product divides one factor.",
+        "Apply it to a*a."
+      ],
+      "solution": "Since p|a*a and p is prime, Euclid's lemma implies p|a or p|a. Thus p|a."
+    },
+    {
+      "id": "num-04",
+      "subject": "Number Theory",
+      "title": "Three Consecutive Integers",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Prove that the product of any three consecutive integers is divisible by 6.",
+      "skills": [
+        "consecutive integers",
+        "divisibility"
+      ],
+      "hints": [
+        "Among three consecutive integers, one is divisible by 3.",
+        "At least one is even."
+      ],
+      "solution": "Among n,n+1,n+2, exactly one is divisible by 3, and at least one is even. Since 2 and 3 are coprime, their product 6 divides n(n+1)(n+2)."
+    },
+    {
+      "id": "num-05",
+      "subject": "Number Theory",
+      "title": "A Modular Inverse",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Find the multiplicative inverse of 7 modulo 26.",
+      "skills": [
+        "congruences",
+        "modular inverses"
+      ],
+      "hints": [
+        "Find an integer k such that 7k is 1 more than a multiple of 26.",
+        "Try the Euclidean algorithm or inspect small multiples."
+      ],
+      "solution": "Since 7*15=105=4*26+1, the inverse is 15 modulo 26."
+    },
+    {
+      "id": "num-06",
+      "subject": "Number Theory",
+      "title": "A Coprime Cancellation Rule",
+      "difficulty": 4,
+      "complexity": "B",
+      "category": "normal",
+      "statement": "Suppose gcd(a,b)=1 and a divides bc, where a,b,c are integers. Prove that a divides c.",
+      "skills": [
+        "Bezout identity",
+        "divisibility"
+      ],
+      "hints": [
+        "Use integers u,v with ua+vb=1.",
+        "Multiply the identity by c."
+      ],
+      "solution": "Because gcd(a,b)=1, there are integers u,v with ua+vb=1. Multiplying by c gives uac+vbc=c. Both terms on the left are divisible by a, so a divides c."
+    },
+    {
+      "id": "num-07",
+      "subject": "Number Theory",
+      "title": "A GCD Dividing Three",
+      "difficulty": 5,
+      "complexity": "B",
+      "category": "normal",
+      "statement": "For coprime integers a,b, prove that gcd(a+b, a^2-ab+b^2) divides 3.",
+      "skills": [
+        "gcd manipulations",
+        "modular reduction"
+      ],
+      "hints": [
+        "Reduce the quadratic expression modulo a+b.",
+        "Show that the common divisor is coprime to a."
+      ],
+      "solution": "Let d=gcd(a+b,a^2-ab+b^2). Since d divides a+b, we have b congruent to -a modulo d. Therefore a^2-ab+b^2 is congruent to a^2+a^2+a^2=3a^2 modulo d, so d divides 3a^2. Also gcd(d,a)=1, because any common divisor of d and a divides a+b and a, hence divides b, contradicting gcd(a,b)=1 unless it is 1. Thus d divides 3."
+    },
+    {
+      "id": "num-08",
+      "subject": "Number Theory",
+      "title": "Infinitely Many Primes of the Form 4k+1",
+      "difficulty": 6,
+      "complexity": "A",
+      "category": "normal",
+      "statement": "Prove that there are infinitely many primes congruent to 1 modulo 4.",
+      "skills": [
+        "Euclid-style contradiction",
+        "quadratic residues",
+        "prime divisors"
+      ],
+      "hints": [
+        "Assume there are only finitely many such primes and build an integer one more than a square.",
+        "A prime divisor of m^2+1 makes -1 a quadratic residue modulo that prime.",
+        "Use Fermat's little theorem to determine the prime's residue modulo 4."
+      ],
+      "solution": "Suppose the primes congruent to 1 modulo 4 are p_1,...,p_r. Let M=2p_1...p_r and N=M^2+1. Let q be any prime divisor of N. Then M^2 congruent to -1 modulo q, so q does not divide M and -1 is a quadratic residue modulo q. By Euler's criterion, (-1)^((q-1)/2) congruent to 1 modulo q, which forces (q-1)/2 to be even; hence q congruent to 1 modulo 4. But q cannot be any p_i, since N is congruent to 1 modulo every p_i. This gives a new prime congruent to 1 modulo 4, a contradiction."
+    },
+    {
+      "id": "num-09",
+      "subject": "Number Theory",
+      "title": "Markov-Type Equation and Vieta Descent",
+      "difficulty": 7,
+      "complexity": "A",
+      "category": "extra_hard",
+      "statement": "Determine all positive integer triples (x,y,z) satisfying x^2+y^2+z^2=3xyz.",
+      "skills": [
+        "Vieta jumping",
+        "descent",
+        "integer roots"
+      ],
+      "hints": [
+        "View the equation as a quadratic in the largest variable z.",
+        "The other root is an integer; show it is positive and smaller, except at the smallest base cases.",
+        "Use descent to reach (1,1,1), then reverse the replacement."
+      ],
+      "solution": "The equation is symmetric, so order x<=y<=z. Regard it as z^2-3xy z+(x^2+y^2)=0. Its other root is z'=3xy-z, an integer by Vieta's formulas, and z z'=x^2+y^2>0, so z'>0. If (x,y)=(1,1), the quadratic is (z-1)(z-2)=0, giving (1,1,1) or (1,1,2). Otherwise evaluate f(y)=y^2-3xy*y+x^2+y^2=x^2-(3x-2)y^2<0, because y>=x>=1 and (x,y)!=(1,1). Since f has roots z' and z and f(y)<0, we get z'<y<z. Thus replacing z by z' gives a smaller positive integer solution. Repeating descent eventually reaches (1,1,1) or (1,1,2); the latter descends to (1,1,1). Conversely, the equation is preserved by replacing any coordinate z with 3xy-z, as this exchanges the two roots of the quadratic. Therefore all positive integer solutions are obtained from (1,1,1) by finitely many permutations and mutations (x,y,z)->(x,y,3xy-z), retaining positive coordinates."
+    },
+    {
+      "id": "geo-01",
+      "subject": "Geometry",
+      "title": "The Third Angle",
+      "difficulty": 1,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Two angles of a triangle measure 40 degrees and 60 degrees. Find the third angle.",
+      "skills": [
+        "triangle angle sum"
+      ],
+      "hints": [
+        "Use the fact that the interior angles of a triangle sum to 180 degrees.",
+        "Subtract the two given angles from 180 degrees."
+      ],
+      "solution": "The third angle is 180-40-60=80 degrees."
+    },
+    {
+      "id": "geo-02",
+      "subject": "Geometry",
+      "title": "Base Angles in an Isosceles Triangle",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "In triangle ABC, AB=AC and angle A=40 degrees. Find angles B and C.",
+      "skills": [
+        "isosceles triangles",
+        "angle sum"
+      ],
+      "hints": [
+        "Equal sides have equal opposite angles.",
+        "Use the triangle angle sum."
+      ],
+      "solution": "Since AB=AC, the base angles B and C are equal. Their sum is 180-40=140 degrees, so each is 70 degrees."
+    },
+    {
+      "id": "geo-03",
+      "subject": "Geometry",
+      "title": "Distance to a Chord",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "A circle has radius 5. A chord has length 6. Find the perpendicular distance from the centre to the chord.",
+      "skills": [
+        "right triangles",
+        "circle geometry"
+      ],
+      "hints": [
+        "The perpendicular from the centre bisects the chord.",
+        "Use the Pythagorean theorem in the resulting right triangle."
+      ],
+      "solution": "The half-chord is 3. If d is the distance from the centre, then d^2+3^2=5^2, so d=4."
+    },
+    {
+      "id": "geo-04",
+      "subject": "Geometry",
+      "title": "Opposite Angles in a Cyclic Quadrilateral",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "Prove that opposite interior angles of a cyclic quadrilateral are supplementary.",
+      "skills": [
+        "cyclic quadrilaterals",
+        "inscribed angles"
+      ],
+      "hints": [
+        "Express each angle as half the measure of its intercepted arc.",
+        "The two relevant arcs together make the full circle."
+      ],
+      "solution": "Let ABCD be cyclic. Angles A and C intercept the two arcs BCD and BAD, respectively. Those arcs together make 360 degrees. By the inscribed-angle theorem, angle A+angle C is half of 360 degrees, hence 180 degrees. The other opposite pair is analogous."
+    },
+    {
+      "id": "geo-05",
+      "subject": "Geometry",
+      "title": "A Similar-Triangle Area Ratio",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "In triangle ABC, points D on AB and E on AC satisfy DE parallel to BC. Prove that area(ADE)/area(ABC)=(AD/AB)^2.",
+      "skills": [
+        "similar triangles",
+        "area ratios"
+      ],
+      "hints": [
+        "Use the parallel lines to establish similarity.",
+        "Areas of similar triangles scale as the square of the side ratio."
+      ],
+      "solution": "Since DE is parallel to BC, triangles ADE and ABC are similar with linear scale factor AD/AB. The ratio of their areas is the square of this factor, giving the result."
+    },
+    {
+      "id": "geo-06",
+      "subject": "Geometry",
+      "title": "A Right-Triangle Calculation",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "A right triangle has legs of lengths 6 and 8. Find its hypotenuse and area.",
+      "skills": [
+        "Pythagorean theorem",
+        "triangle area"
+      ],
+      "hints": [
+        "Apply the Pythagorean theorem.",
+        "Use one half the product of the perpendicular sides for area."
+      ],
+      "solution": "The hypotenuse is sqrt(6^2+8^2)=sqrt(100)=10. The area is (1/2)*6*8=24."
+    },
+    {
+      "id": "geo-07",
+      "subject": "Geometry",
+      "title": "Diagonals of a Parallelogram",
+      "difficulty": 3,
+      "complexity": "C",
+      "category": "normal",
+      "statement": "Prove that the diagonals of a parallelogram bisect each other.",
+      "skills": [
+        "parallelograms",
+        "similar triangles"
+      ],
+      "hints": [
+        "Let the diagonals meet at O.",
+        "Use a pair of alternate interior angles and the equal opposite sides."
+      ],
+      "solution": "Let ABCD be a parallelogram and let diagonals AC and BD meet at O. Since AB is parallel to CD and BD is a transversal, angle ABO=CDO. Also angle AOB=COD because they are vertical angles. Opposite sides of a parallelogram are equal, so AB=CD. Thus triangles AOB and COD are congruent by AAS. Corresponding sides give AO=OC and BO=OD, so the diagonals bisect each other."
+    },
+    {
+      "id": "geo-08",
+      "subject": "Geometry",
+      "title": "The Orthocentre Angle",
+      "difficulty": 5,
+      "complexity": "B",
+      "category": "normal",
+      "statement": "In an acute triangle ABC with orthocentre H, prove that angle BHC=180 degrees-angle A.",
+      "skills": [
+        "orthocentre",
+        "perpendicular lines",
+        "angle chasing"
+      ],
+      "hints": [
+        "Use BH perpendicular to AC and CH perpendicular to AB.",
+        "Compare the angle between the two perpendicular lines with angle A."
+      ],
+      "solution": "Since H is the orthocentre, BH is perpendicular to AC and CH is perpendicular to AB. Rotating both lines AB and AC by 90 degrees preserves the angle between them, but the rays HB and HC form the supplementary angle in the interior region containing H. Therefore angle BHC=180 degrees-angle BAC."
+    },
+    {
+      "id": "geo-09",
+      "subject": "Geometry",
+      "title": "Morley's Theorem",
+      "difficulty": 7,
+      "complexity": "A",
+      "category": "extra_hard",
+      "statement": "In triangle ABC, trisect each interior angle. Let X,Y,Z be the intersections of the pairs of adjacent internal trisectors nearest sides AB, BC, CA, respectively. Prove that triangle XYZ is equilateral.",
+      "skills": [
+        "trigonometric geometry",
+        "sine rule",
+        "trigonometric identities"
+      ],
+      "hints": [
+        "Write alpha=A/3, beta=B/3, gamma=C/3, so alpha+beta+gamma=60 degrees.",
+        "Use the sine rule in the small triangles adjacent to AB and BC to express BX and BY.",
+        "Apply the cosine rule in triangle BXY and simplify using cos(pi-beta)=-cos(beta)."
+      ],
+      "solution": "Put alpha=A/3, beta=B/3, gamma=C/3, so alpha+beta+gamma=pi/3. Let R be the circumradius of ABC. By the sine rule in triangle ABX, BX=AB*sin(alpha)/sin(alpha+beta)=2R*sin(3gamma)*sin(alpha)/sin(pi/3-gamma). The identity sin(3t)=4 sin(t) sin(pi/3+t) sin(pi/3-t) gives BX=8R sin(alpha)sin(gamma)sin(pi/3+gamma). Similarly, in triangle BCY, BY=8R sin(alpha)sin(gamma)sin(pi/3+alpha). The angle XBY is beta. By the cosine rule, XY^2/(8R sin(alpha)sin(gamma))^2 equals sin^2(pi/3+gamma)+sin^2(pi/3+alpha)-2sin(pi/3+gamma)sin(pi/3+alpha)cos(beta). Set u=pi/3+gamma and v=pi/3+alpha. Since u+v=pi-beta, the expression is sin^2(beta): indeed sin^2u+sin^2v=1-cos(u+v)cos(u-v), and 2sin u sin v=cos(u-v)-cos(u+v); substituting cos(u+v)=-cos(beta) gives 1-cos^2(beta). Thus XY=8R sin(alpha)sin(beta)sin(gamma). Cyclically the same calculation gives YZ=ZX=8R sin(alpha)sin(beta)sin(gamma). Hence XYZ is equilateral."
+    },
+    {
+      "id": "cal-01",
+      "subject": "Calculus",
+      "title": "A Trigonometric Limit",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Evaluate lim_(x->0) sin(3x)/x, where x is measured in radians.",
+      "skills": [
+        "limits",
+        "standard trigonometric limit"
+      ],
+      "hints": [
+        "Factor out 3.",
+        "Use lim_(u->0) sin(u)/u=1."
+      ],
+      "solution": "Write sin(3x)/x=3*[sin(3x)/(3x)]. As x tends to 0, the bracket tends to 1, so the limit is 3."
+    },
+    {
+      "id": "cal-02",
+      "subject": "Calculus",
+      "title": "A Derivative at a Point",
+      "difficulty": 1,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Let f(x)=x^3-2x. Find f'(2).",
+      "skills": [
+        "power rule",
+        "derivatives"
+      ],
+      "hints": [
+        "Differentiate each term.",
+        "Substitute x=2 after differentiating."
+      ],
+      "solution": "The derivative is f'(x)=3x^2-2. Hence f'(2)=12-2=10."
+    },
+    {
+      "id": "cal-03",
+      "subject": "Calculus",
+      "title": "A Definite Integral",
+      "difficulty": 2,
+      "complexity": "D",
+      "category": "normal",
+      "statement": "Evaluate the integral from 0 to 2 of (3x^2+1) dx.",
+      "skills": [
+        "antiderivatives",
+        "definite integrals"
+      ],
+      "hints": [
+        "Find an antiderivative.",
+        "Evaluate it at the upper and lower limits."
+      ],
+      "solution": "An antiderivative is x^3+x. Therefore the integral is (2^3+2)-(0)=10."
+    },
+    {
+      "id": "cal-04",
+      "subject": "Calculus",
+      "title": "A Logarithmic Inequality",
+      "difficulty": 4,
+      "complexity": "B",
+      "category": "normal",
+      "statement": "Prove that ln(x)<=x-1 for every x>0, with equality if and only if x=1.",
+      "skills": [
+        "derivatives",
+        "global inequalities",
+        "critical points"
+      ],
+      "hints": [
+        "Define g(x)=x-1-ln(x).",
+        "Find where g decreases and increases.",
+        "Check the value at its unique critical point."
+      ],
+      "solution": "Let g(x)=x-1-ln(x). Then g'(x)=1-1/x=(x-1)/x. Thus g decreases on (0,1) and increases on (1,infinity), so its global minimum occurs at x=1. Since g(1)=0, we have g(x)>=0, with equality only at x=1."
+    },
+    {
+      "id": "cal-05",
+      "subject": "Calculus",
+      "title": "The Sharp Area Bound for a Derivative-Limited Function",
+      "difficulty": 7,
+      "complexity": "A",
+      "category": "extra_hard",
+      "statement": "Let f:[0,1]->R be continuous on [0,1], differentiable on (0,1), with f(0)=f(1)=0 and |f'(x)|<=1 for all 0<x<1. Prove that |integral_0^1 f(x) dx|<=1/4. Show that 1/4 is the best possible upper bound, although equality is not attained by any such differentiable f.",
+      "skills": [
+        "mean value theorem",
+        "sharp inequalities",
+        "uniform approximation"
+      ],
+      "hints": [
+        "Use the mean value theorem on [0,x] and [x,1] to bound |f(x)|.",
+        "Integrate the resulting pointwise tent-shaped bound.",
+        "Construct smooth functions approaching the tent function while keeping the derivative magnitude below 1."
+      ],
+      "solution": "By the mean value theorem, |f(x)|=|f(x)-f(0)|<=x and |f(x)|=|f(x)-f(1)|<=1-x. Hence |f(x)|<=min(x,1-x). Therefore |integral_0^1 f(x)dx|<=integral_0^1 |f(x)|dx<=integral_0^1 min(x,1-x)dx=1/4. If equality held, continuity and the pointwise bound would force f(x)=min(x,1-x) everywhere or its negative everywhere; that function has a corner at x=1/2 and is not differentiable there. So equality is not attained. To show sharpness, for epsilon>0 define f_e(x)=sqrt(1/4+epsilon^2)-sqrt((x-1/2)^2+epsilon^2). Then f_e is smooth, vanishes at 0 and 1, and |f_e'(x)|=|x-1/2|/sqrt((x-1/2)^2+epsilon^2)<1. As epsilon tends to 0, f_e converges uniformly to min(x,1-x), so its integral tends to 1/4. Thus no smaller universal upper bound is possible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MathNet: A Global Multimodal Benchmark for Mathematical Reasoning and Retrieval",
+      "authors": "Shaden Alshammari, Kevin Wen, Abrar Zainal, Mark Hamilton, Navid Safaei, Sultan Albarakati, William T. Freeman, Antonio Torralba",
+      "year": 2026,
+      "publication": "ICLR 2026",
+      "url": "https://mathnet.mit.edu/",
+      "note": "Used as a broad cross-national retrieval and structural-similarity reference; the questions in this set are original syntheses, not copied MathNet statements."
+    },
+    {
+      "title": "Crux Mathematicorum",
+      "authors": "Canadian Mathematical Society",
+      "year": 2026,
+      "publication": "Crux Mathematicorum, Vol. 52",
+      "url": "https://cms.math.ca/publications/crux/",
+      "note": "Peer-reviewed secondary/undergraduate problem-solving journal used to inform proof style and level calibration; no statement is reproduced."
+    },
+    {
+      "title": "Journal of Integer Sequences",
+      "authors": "Editorial board; individual article authors vary",
+      "year": 2026,
+      "publication": "Journal of Integer Sequences, Vol. 29",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/",
+      "note": "Reference for recurrence and integer-sequence methods relevant to the algebra and number-theory themes; no specific article is claimed as a direct source."
+    },
+    {
+      "title": "Olympiad problem archive",
+      "authors": "MathJack",
+      "year": 2026,
+      "publication": "MathJack problem collection",
+      "url": "https://mathjack.org/problems",
+      "note": "Used to compare contest topic coverage and common proof techniques; all statements here were newly written."
+    },
+    {
+      "title": "Olympiad Collection",
+      "authors": "Lyran Math",
+      "year": 2026,
+      "publication": "Lyran Math competition archive",
+      "url": "https://lyranmath.com/collection",
+      "note": "Used as a cross-national contest-level and topic reference; no source problem was copied."
+    },
+    {
+      "title": "International Mathematical Olympiad Problems Archive",
+      "authors": "International Mathematical Olympiad",
+      "year": 2026,
+      "publication": "Official IMO archive",
+      "url": "https://www.imo-official.org/problems.aspx",
+      "note": "Used to calibrate the proof depth expected of the extra-hard algebra, combinatorics, number theory, and geometry items; the items are original formulations."
+    },
+    {
+      "title": "Mathematical Excalibur",
+      "authors": "Department of Mathematics, HKUST",
+      "year": 2026,
+      "publication": "HKUST Mathematical Excalibur",
+      "url": "https://www.math.hkust.edu.hk/excalibur/excalibur.htm",
+      "note": "Used as an additional olympiad exposition and problem-corner reference for secondary-school proof style."
+    },
+    {
+      "title": "Math Competitions and Magazines Archive",
+      "authors": "Curated archive",
+      "year": 2026,
+      "publication": "Online archive",
+      "url": "https://mathcompandmagarch.blogspot.com/p/welcome-to-my-blog-here-you-can.html",
+      "note": "Used as a discovery index for competition and magazine material; source statements were not reused."
+    },
+    {
+      "title": "Mathematics Magazine",
+      "authors": "Mathematical Association of America",
+      "year": 2026,
+      "publication": "Mathematics Magazine",
+      "url": "https://maa.org/publication/mathematics-magazine/",
+      "note": "Publisher page confirms its expository and Problems and Solutions sections; used as a publication-level reference for mathematical exposition, not as a source of copied problems."
+    },
+    {
+      "title": "The American Mathematical Monthly",
+      "authors": "Mathematical Association of America",
+      "year": 2026,
+      "publication": "The American Mathematical Monthly",
+      "url": "https://maa.org/publication/the-american-mathematical-monthly/",
+      "note": "Publisher page confirms its Problems and Solutions section; used as a problem-writing and proof-style reference, not as a source of copied statements."
+    },
+    {
+      "title": "The College Mathematics Journal",
+      "authors": "Mathematical Association of America",
+      "year": 2026,
+      "publication": "The College Mathematics Journal",
+      "url": "https://maa.org/publication/college-mathematics-journal/",
+      "note": "Peer-reviewed journal with a Problems and Solutions section; used as a reference for proof exposition and upper-secondary/early-undergraduate transition."
+    },
+    {
+      "title": "The Mathematical Gazette",
+      "authors": "Association for Mathematics in Education",
+      "year": 2026,
+      "publication": "The Mathematical Gazette",
+      "url": "https://amie.org.uk/publications/the-mathematical-gazette/",
+      "note": "Its upper-secondary-to-early-university scope and student problem corner informed level calibration and exposition."
+    },
+    {
+      "title": "Art of Problem Solving Resources",
+      "authors": "Art of Problem Solving",
+      "year": 2026,
+      "publication": "AoPS resources and AoPSWiki",
+      "url": "https://artofproblemsolving.com/resources",
+      "note": "Used as a discovery index for competition problem archives and problem-solving pedagogy; no AoPS statement or solution is reproduced."
+    },
+    {
+      "title": "International Mathematical Olympiad — archives and link collection",
+      "authors": "IMO archive link collection",
+      "year": 2026,
+      "publication": "International Mathematical Olympiad archive directory",
+      "url": "https://olympiads.win.tue.nl/imo/index.html",
+      "note": "Used as a discovery directory for IMO, AoPS, MathLinks and other contest archives; it informed cross-checking of topics and expected proof depth."
+    }
+  ]
+}
